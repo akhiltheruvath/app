@@ -1,0 +1,65 @@
+.body{
+    background-color:rgba(41, 39, 49, 0.651);
+}
+.inputarea{
+    width: 450px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+input{
+    border-radius: 5px;
+    height: 50px;
+    background-color: rgba(3, 3, 3, 0.158);
+    border: none;
+}
+.logbutton{
+    width: 450px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logbtn{
+    width: 150px;
+    height: 50px;
+     background: linear-gradient(90deg, #005bea, #00c6fb);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.logbtn:hover {
+  transform: translateY(-4px);
+}
+
+.logbtn:active {
+  transform: scale(0.99);
+}
+
+.textarea{
+    height:200px;
+    width: 400px;
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    display: flex;
+    color: white;
+    justify-content: center;
+    flex-direction: column;
+ border: 1px solid #2b3b9b; 
+  
+
+}
+.text{
+    font-size: 20px;
+
+}

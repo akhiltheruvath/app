@@ -1,0 +1,22 @@
+.button{
+    display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  margin: 10px;
+  font-weight: 600;
+  color: #fff;
+    background: linear-gradient(135deg, #49618f 0%, #1b3b6f 50%, #0a66c2 100%);
+  border: none;
+  border-radius: 28px;
+  box-shadow: 0 8px 18px rgba(255,77,128,0.18), inset 0 -2px 0 rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+  text-decoration: none;
+     
+}
+.button:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(255,77,128,0.18);
+}
